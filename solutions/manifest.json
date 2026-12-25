@@ -1,0 +1,2560 @@
+{
+ "count": 50,
+ "total_runtime_sec": 1542.48,
+ "problems": [
+  {
+   "index": 1,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $-6^{2}+4\\cdot 3^{2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "0"
+    },
+    {
+     "key": "b",
+     "katex": "72"
+    },
+    {
+     "key": "c",
+     "katex": "-72"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "The sign sits outside the power: $-6^{2}=-36$, not $+36$.",
+   "audio": "audio/problem-01.mp3",
+   "duration_sec": 34.68,
+   "steps": [
+    {
+     "katex": "-6^{2}+4\\cdot 3^{2}",
+     "line": "أول حاجة نقرا expression بالترتيب: فيه minus قبل six، وفيه four times three squared. مش أي حاجة نرفعها square.",
+     "start_sec": 0.0,
+     "duration_sec": 9.52
+    },
+    {
+     "katex": "-6^{2}=-(6^{2})=-36",
+     "line": "خد بالك: minus هنا بره square، يعني minus six squared، يعني minus thirty six، مش plus thirty six. ده أشهر trap في السؤال ده.",
+     "start_sec": 9.52,
+     "duration_sec": 10.56
+    },
+    {
+     "katex": "4\\cdot 3^{2}=4\\cdot 9=36",
+     "line": "و four times three squared: square الأول لل three، يعني nine، وبعدين نضرب في four، يعني thirty six.",
+     "start_sec": 20.08,
+     "duration_sec": 8.16
+    },
+    {
+     "katex": "-36+36=0",
+     "line": "نجمع: minus thirty six plus thirty six equals zero. يعني (a).",
+     "start_sec": 28.24,
+     "duration_sec": 6.44
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $\\dfrac{4^{0}\\cdot 2^{-2}}{3^{-1}\\cdot 4^{-2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{12}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "d",
+     "katex": "12"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4^{-2}$ is $\\\\frac{1}{16}$, not $-16$.",
+   "audio": "audio/problem-02.mp3",
+   "duration_sec": 38.6,
+   "steps": [
+    {
+     "katex": "\\dfrac{4^{0}\\cdot 2^{-2}}{3^{-1}\\cdot 4^{-2}}",
+     "line": "expression ده كله multiplication و division، مفيش قاعدة واحدة تختصره. أحسن route: كل factor يتحول ل number عادي، وبعدين نقسم.",
+     "start_sec": 0.0,
+     "duration_sec": 9.28
+    },
+    {
+     "katex": "4^{0}\\cdot 2^{-2}=1\\cdot\\dfrac{1}{4}=\\dfrac{1}{4}",
+     "line": "four to the zero equals one، و two to the minus two equals one over four. numerator بقى one quarter.",
+     "start_sec": 9.28,
+     "duration_sec": 8.64
+    },
+    {
+     "katex": "3^{-1}\\cdot 4^{-2}=\\dfrac{1}{3}\\cdot\\dfrac{1}{16}=\\dfrac{1}{48}",
+     "line": "denominator: three to the minus one equals one over three، و four to the minus two equals one over sixteen، يعني one over forty eight.",
+     "start_sec": 17.92,
+     "duration_sec": 10.96
+    },
+    {
+     "katex": "\\dfrac{1/4}{1/48}=\\dfrac{1}{4}\\cdot 48=12",
+     "line": "division fraction على fraction: نضرب في reciprocal. one quarter times forty eight equals twelve. يعني (d).",
+     "start_sec": 28.88,
+     "duration_sec": 9.72
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "topic": "Integer exponents",
+   "question": "Evaluate: $2^{-1}+4^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "6"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{4}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{6}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "The tempting wrong answer is $\\\\frac{1}{6}$: adding the bases. $2^{-1}+4^{-1}\\\\neq(2+4)^{-1}$.",
+   "audio": "audio/problem-03.mp3",
+   "duration_sec": 23.36,
+   "steps": [
+    {
+     "katex": "2^{-1}+4^{-1}",
+     "line": "addition two fractions، مفيش shortcut. negative exponent بيقول لنا نقلب، مش نطرح.",
+     "start_sec": 0.0,
+     "duration_sec": 8.08
+    },
+    {
+     "katex": "=\\dfrac{1}{2}+\\dfrac{1}{4}",
+     "line": "two to the minus one equals one half، و four to the minus one equals one quarter.",
+     "start_sec": 8.08,
+     "duration_sec": 7.36
+    },
+    {
+     "katex": "=\\dfrac{2}{4}+\\dfrac{1}{4}=\\dfrac{3}{4}",
+     "line": "نوحّد denominators: two over four plus one over four equals three over four. يعني (b).",
+     "start_sec": 15.44,
+     "duration_sec": 7.92
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(2w^{4}v^{-5}\\right)^{-2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{v^{10}}{4w^{8}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4v^{10}}{w^{8}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{v^{10}w^{8}}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(2w^{4})^{-2}$ gives $2^{-2}w^{-8}$: the 2 is inside the bracket and takes the power too.",
+   "audio": "audio/problem-04.mp3",
+   "duration_sec": 31.92,
+   "steps": [
+    {
+     "katex": "\\left(2w^{4}v^{-5}\\right)^{-2}",
+     "line": "bracket كله مرفوع ل negative exponent. أول ما تشوف كده، اعرف إن route هو توزيع exponent على كل factor جوه قبل أي حاجة.",
+     "start_sec": 0.0,
+     "duration_sec": 9.64
+    },
+    {
+     "katex": "=2^{-2}w^{-8}v^{10}",
+     "line": "power فوق power معناها ضرب exponents: w to the four times minus two equals minus eight، و v to the minus five times minus two equals ten.",
+     "start_sec": 9.64,
+     "duration_sec": 12.64
+    },
+    {
+     "katex": "=\\dfrac{v^{10}}{4w^{8}}",
+     "line": "two to the minus two equals one quarter، و w عليها negative exponent فتنزل تحت denominator.",
+     "start_sec": 22.28,
+     "duration_sec": 8.16
+    },
+    {
+     "katex": "=\\dfrac{v^{10}}{4w^{8}}",
+     "line": "وصلنا لـ (a).",
+     "start_sec": 30.44,
+     "duration_sec": 1.48
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{2x^{4}y^{-1}}{x^{-6}y^{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2x^{2}}{y^{4}}"
+    },
+    {
+     "key": "b",
+     "katex": "2x^{10}y^{4}"
+    },
+    {
+     "key": "c",
+     "katex": "2x^{-2}y^{-4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4-(-6)=10$, not $-2$. And the answer is not printed, so (d) is real.",
+   "audio": "audio/problem-05.mp3",
+   "duration_sec": 32.64,
+   "steps": [
+    {
+     "katex": "\\dfrac{2x^{4}y^{-1}}{x^{-6}y^{3}}",
+     "line": "division على نفس base: نطرح exponents. و two ثابت مالوش علاقة، نسيبه بره.",
+     "start_sec": 0.0,
+     "duration_sec": 6.68
+    },
+    {
+     "katex": "x^{4-(-6)}=x^{10}",
+     "line": "لل x: four minus minus six، يعني four plus six equals ten. ده اللي بيغلط فيه الناس.",
+     "start_sec": 6.68,
+     "duration_sec": 8.6
+    },
+    {
+     "katex": "y^{-1-3}=y^{-4}=\\dfrac{1}{y^{4}}",
+     "line": "لل y: minus one minus three equals minus four، فتنزل تحت denominator.",
+     "start_sec": 15.28,
+     "duration_sec": 8.2
+    },
+    {
+     "katex": "=\\dfrac{2x^{10}}{y^{4}}",
+     "line": "النتيجة two x to the ten over y to the four، وهي مش موجودة في (a) ولا (b) ولا (c)، يعني (d) None of these.",
+     "start_sec": 23.48,
+     "duration_sec": 9.16
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{m^{-2}n^{-10}}{m^{-7}n^{-3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "m^{5}n^{7}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{m^{5}}{n^{7}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{n^{7}}{m^{5}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$-10-(-3)=-7$, not $-13$.",
+   "audio": "audio/problem-06.mp3",
+   "duration_sec": 29.32,
+   "steps": [
+    {
+     "katex": "\\dfrac{m^{-2}n^{-10}}{m^{-7}n^{-3}}",
+     "line": "نفس pattern اللي قبله بالظبط: division، فنطرح. الفرق إن الاتنين negative، فالطرح محتاج تركيز.",
+     "start_sec": 0.0,
+     "duration_sec": 7.64
+    },
+    {
+     "katex": "m^{-2-(-7)}=m^{5}",
+     "line": "m: minus two minus minus seven equals minus two plus seven equals five.",
+     "start_sec": 7.64,
+     "duration_sec": 7.92
+    },
+    {
+     "katex": "n^{-10-(-3)}=n^{-7}",
+     "line": "n: minus ten minus minus three equals minus seven، يعني تحت denominator.",
+     "start_sec": 15.56,
+     "duration_sec": 8.84
+    },
+    {
+     "katex": "=\\dfrac{m^{5}}{n^{7}}",
+     "line": "يبقى m to the five over n to the seven، يعني (b).",
+     "start_sec": 24.4,
+     "duration_sec": 4.92
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\dfrac{\\left(2p^{2}\\right)^{-3}q^{4}}{(6q)^{-1}p^{-7}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4pq^{5}}{3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3p}{4q^{5}}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{3pq^{5}}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(6q)^{-1}$ is $\\\\frac{1}{6q}$, not $\\\\frac{6}{q}$.",
+   "audio": "audio/problem-07.mp3",
+   "duration_sec": 63.76,
+   "steps": [
+    {
+     "katex": "\\dfrac{\\left(2p^{2}\\right)^{-3}q^{4}}{(6q)^{-1}p^{-7}}",
+     "line": "فيه brackets على الاتنين وفيه fraction. route: نفك brackets كل واحد لوحده، وبعدين نستخدم rule division.",
+     "start_sec": 0.0,
+     "duration_sec": 6.92
+    },
+    {
+     "katex": "\\left(2p^{2}\\right)^{-3}=2^{-3}p^{-6}=\\dfrac{p^{-6}}{8}",
+     "line": "(two p squared) to the minus three equals two to the minus three times p to the minus six equals p to the minus six over eight. two جوه bracket، فتاخد exponent معاها.",
+     "start_sec": 6.92,
+     "duration_sec": 15.28
+    },
+    {
+     "katex": "(6q)^{-1}p^{-7}=\\dfrac{1}{6q\\,p^{7}}",
+     "line": "denominator: (six q) to the minus one equals one over six q، و p to the minus seven equals one over p to the seven، يعني one over six q p to the seven.",
+     "start_sec": 22.2,
+     "duration_sec": 13.12
+    },
+    {
+     "katex": "\\dfrac{p^{-6}}{8}\\cdot 6q\\,p^{7}=\\dfrac{6}{8}\\,p\\,q^{5}",
+     "line": "نقسم: p to the minus six over eight times six q p to the seven. p: minus six plus seven equals one. و q: عندنا q to the one من six q فوق، و q to the four فوق كمان، فـ sum بتاعهم q to the five، ومفيش q تحت خالص.",
+     "start_sec": 35.32,
+     "duration_sec": 20.8
+    },
+    {
+     "katex": "=\\dfrac{3pq^{5}}{4}",
+     "line": "six over eight equals three over four، يعني three p q to the five over four، (c).",
+     "start_sec": 56.12,
+     "duration_sec": 7.64
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "topic": "Integer exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(\\dfrac{z^{2}y^{-1}x^{-3}}{x^{-8}z^{6}y^{4}}\\right)^{-4}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x^{20}}{y^{20}z^{16}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{z^{16}}{y^{20}x^{20}}"
+    },
+    {
+     "key": "c",
+     "katex": "y^{20}z^{16}x^{20}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Raising the whole bracket to $-4$ first multiplies four subtractions at once.",
+   "audio": "audio/problem-08.mp3",
+   "duration_sec": 49.44,
+   "steps": [
+    {
+     "katex": "\\left(\\dfrac{z^{2}y^{-1}x^{-3}}{x^{-8}z^{6}y^{4}}\\right)^{-4}",
+     "line": "negative exponent بره fraction كله. أسهل route: نبسّط اللي جوه الأول، وبعدين نرفع الناتج للـ exponent. لو رفعنا الأول هنضرب ست operations في minus four ونتلغبط.",
+     "start_sec": 0.0,
+     "duration_sec": 13.08
+    },
+    {
+     "katex": "=x^{5}y^{-5}z^{-4}",
+     "line": "جوه: x: minus three minus minus eight equals five. y: minus one minus four equals minus five. z: two minus six equals minus four.",
+     "start_sec": 13.08,
+     "duration_sec": 17.04
+    },
+    {
+     "katex": "=\\left(x^{5}y^{-5}z^{-4}\\right)^{-4}=x^{-20}y^{20}z^{16}",
+     "line": "دلوقتي نرفع للـ exponent minus four: كل exponent يتضرب في minus four.",
+     "start_sec": 30.12,
+     "duration_sec": 6.76
+    },
+    {
+     "katex": "=\\dfrac{z^{16}y^{20}}{x^{20}}",
+     "line": "x عليها negative exponent، فتنزل تحت: z to the sixteen y to the twenty over x to the twenty. الشكل ده مش موجود في الاختيارات، يعني (d).",
+     "start_sec": 36.88,
+     "duration_sec": 12.56
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x-y^{-1}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{xy-1}{y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{y}{x-1}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{y}{xy-1}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(x-y^{-1})^{-1}\\\\neq x^{-1}-y$: a power never distributes over a sum or a difference.",
+   "audio": "audio/problem-09.mp3",
+   "duration_sec": 45.12,
+   "steps": [
+    {
+     "katex": "\\left(x-y^{-1}\\right)^{-1}",
+     "line": "ده سؤال الامتحان بالحرف. الشكل اللي بيخدع: bracket فيه subtraction، وفيه negative exponent جوه. أول قرار: ممنوع نوزّع exponent على termين بينهم addition أو subtraction.",
+     "start_sec": 0.0,
+     "duration_sec": 13.92
+    },
+    {
+     "katex": "x-y^{-1}=x-\\dfrac{1}{y}",
+     "line": "route الصح: نبسّط اللي جوه bracket الأول، نخليه one fraction.",
+     "start_sec": 13.92,
+     "duration_sec": 5.0
+    },
+    {
+     "katex": "=\\dfrac{xy-1}{y}",
+     "line": "نوحّد denominator: x y over y minus one over y equals (x y minus one) over y.",
+     "start_sec": 18.92,
+     "duration_sec": 9.12
+    },
+    {
+     "katex": "\\left(\\dfrac{xy-1}{y}\\right)^{-1}=\\dfrac{y}{xy-1}",
+     "line": "exponent minus one معناها نقلب fraction بس: (x y minus one) over y يبقى y over (x y minus one).",
+     "start_sec": 28.04,
+     "duration_sec": 8.88
+    },
+    {
+     "katex": "=\\dfrac{y}{xy-1}",
+     "line": "يعني (c). والإجابة الغلط المشهورة one over x minus y، وهي اللي بتطلع لما حد يوزّع exponent.",
+     "start_sec": 36.92,
+     "duration_sec": 8.2
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x^{-1}+y^{-1}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{xy}{x+y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{x+y}{xy}"
+    },
+    {
+     "key": "c",
+     "katex": "x+y"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$x+y$ is the answer you get if you forget to flip.",
+   "audio": "audio/problem-10.mp3",
+   "duration_sec": 22.52,
+   "steps": [
+    {
+     "katex": "\\left(x^{-1}+y^{-1}\\right)^{-1}",
+     "line": "نفس pattern بالظبط: bracket فيه addition، ومرفوع ل negative exponent. أول قرار: ممنوع التوزيع.",
+     "start_sec": 0.0,
+     "duration_sec": 8.68
+    },
+    {
+     "katex": "\\dfrac{1}{x}+\\dfrac{1}{y}=\\dfrac{y+x}{xy}",
+     "line": "نجمع جوه الأول: one over x plus one over y، denominator المشترك x y.",
+     "start_sec": 8.68,
+     "duration_sec": 6.28
+    },
+    {
+     "katex": "\\left(\\dfrac{x+y}{xy}\\right)^{-1}",
+     "line": "نقلب fraction للـ exponent minus one.",
+     "start_sec": 14.96,
+     "duration_sec": 2.96
+    },
+    {
+     "katex": "=\\dfrac{xy}{x+y}",
+     "line": "يبقى x y over (x plus y)، (a).",
+     "start_sec": 17.92,
+     "duration_sec": 4.6
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\left(x^{-2}-y^{-2}\\right)^{-1}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x^{2}y^{2}}{x^{2}-y^{2}}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{y^{2}-x^{2}}{x^{2}y^{2}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Writing $\\\\frac{x^{2}y^{2}}{x^{2}-y^{2}}$: the order of the subtraction must be kept.",
+   "audio": "audio/problem-11.mp3",
+   "duration_sec": 46.76,
+   "steps": [
+    {
+     "katex": "\\left(x^{-2}-y^{-2}\\right)^{-1}",
+     "line": "نفس الفكرة، بس بالـ squaring. الـ two steps الثابتين: one fraction جوه، وبعدين نقلب.",
+     "start_sec": 0.0,
+     "duration_sec": 7.04
+    },
+    {
+     "katex": "\\dfrac{1}{x^{2}}-\\dfrac{1}{y^{2}}=\\dfrac{y^{2}-x^{2}}{x^{2}y^{2}}",
+     "line": "one over x squared minus one over y squared، denominator المشترك x squared y squared.",
+     "start_sec": 7.04,
+     "duration_sec": 27.76
+    },
+    {
+     "katex": "=\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}",
+     "line": "نقلب: x squared y squared over (y squared minus x squared). ترتيب subtraction مهم: y الأول لأنها اللي كانت فوق في numerator.",
+     "start_sec": 34.8,
+     "duration_sec": 10.48
+    },
+    {
+     "katex": "=\\dfrac{x^{2}y^{2}}{y^{2}-x^{2}}",
+     "line": "يعني (d).",
+     "start_sec": 45.28,
+     "duration_sec": 1.48
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "topic": "Integer exponents",
+   "question": "Simplify: $\\dfrac{a^{-1}-b^{-1}}{a^{-2}-b^{-2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{ab}{a+b}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{a+b}{ab}"
+    },
+    {
+     "key": "c",
+     "katex": "a-b"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Not cancelling $(b-a)$ is what makes it look long; it always cancels here.",
+   "audio": "audio/problem-12.mp3",
+   "duration_sec": 36.32,
+   "steps": [
+    {
+     "katex": "\\dfrac{a^{-1}-b^{-1}}{a^{-2}-b^{-2}}",
+     "line": "fraction جوه fraction. route الثابت: كل واحد من الاتنين يبقى one fraction، وبعدين نقسم.",
+     "start_sec": 0.0,
+     "duration_sec": 6.84
+    },
+    {
+     "katex": "\\dfrac{1}{a}-\\dfrac{1}{b}=\\dfrac{b-a}{ab}",
+     "line": "numerator: one over a minus one over b equals (b minus a) over a b.",
+     "start_sec": 6.84,
+     "duration_sec": 7.36
+    },
+    {
+     "katex": "\\dfrac{1}{a^{2}}-\\dfrac{1}{b^{2}}=\\dfrac{b^{2}-a^{2}}{a^{2}b^{2}}=\\dfrac{(b-a)(b+a)}{a^{2}b^{2}}",
+     "line": "denominator: (b squared minus a squared) over a squared b squared، و b squared minus a squared equals (b minus a)(b plus a).",
+     "start_sec": 14.2,
+     "duration_sec": 11.84
+    },
+    {
+     "katex": "\\dfrac{b-a}{ab}\\cdot\\dfrac{a^{2}b^{2}}{(b-a)(b+a)}",
+     "line": "نقسم: نضرب في reciprocal، و (b minus a) يتشال من فوق ومن تحت.",
+     "start_sec": 26.04,
+     "duration_sec": 5.68
+    },
+    {
+     "katex": "=\\dfrac{ab}{a+b}",
+     "line": "يفضل a b over (a plus b)، (a).",
+     "start_sec": 31.72,
+     "duration_sec": 4.6
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $36^{\\frac{1}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "18"
+    },
+    {
+     "key": "c",
+     "katex": "1296"
+    },
+    {
+     "key": "d",
+     "katex": "6"
+    }
+   ],
+   "correct": "d",
+   "trap": "18 is half of 36, not the root of 36.",
+   "audio": "audio/problem-13.mp3",
+   "duration_sec": 28.72,
+   "steps": [
+    {
+     "katex": "36^{\\frac{1}{2}}",
+     "line": "أول حاجة نفهمها: rational exponent معناه root. denominator بيقول أي root، و numerator بيقول أي power. هنا denominator two، يبقى square root.",
+     "start_sec": 0.0,
+     "duration_sec": 12.76
+    },
+    {
+     "katex": "36^{\\frac{1}{2}}=\\sqrt{36}",
+     "line": "denominator two يعني square root، و numerator one يعني مفيش power زيادة. يبقى السؤال ببساطة: إيه اللي square بتاعه thirty six؟",
+     "start_sec": 12.76,
+     "duration_sec": 10.72
+    },
+    {
+     "katex": "=6",
+     "line": "six، لأن six squared equals thirty six. يعني (d).",
+     "start_sec": 23.48,
+     "duration_sec": 5.24
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $(-125)^{\\frac{1}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "5"
+    },
+    {
+     "key": "b",
+     "katex": "-5"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no real value}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$-5$ not $5$: an odd root keeps the sign of the base.",
+   "audio": "audio/problem-14.mp3",
+   "duration_sec": 26.88,
+   "steps": [
+    {
+     "katex": "(-125)^{\\frac{1}{3}}",
+     "line": "denominator three يعني cube root، و base negative. هنا لازم تسأل نفسك سؤال قبل ما تبدأ: هل cube root بتاع number negative موجود؟",
+     "start_sec": 0.0,
+     "duration_sec": 12.12
+    },
+    {
+     "katex": "\\sqrt[3]{-125}=-\\sqrt[3]{125}",
+     "line": "أيوه، odd root بيقبل negative، لأن number negative مكعبه negative. even root بس هو اللي مرفوض للـ negative.",
+     "start_sec": 12.12,
+     "duration_sec": 7.92
+    },
+    {
+     "katex": "=-5",
+     "line": "five مكعبها one hundred twenty five، يبقى الجواب minus five، (b).",
+     "start_sec": 20.04,
+     "duration_sec": 6.84
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $-16^{\\frac{3}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "64"
+    },
+    {
+     "key": "b",
+     "katex": "-4096"
+    },
+    {
+     "key": "c",
+     "katex": "-64"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$(-16)^{3/2}$ would have no real value; here the minus is outside, so the question is fine.",
+   "audio": "audio/problem-15.mp3",
+   "duration_sec": 23.84,
+   "steps": [
+    {
+     "katex": "-16^{\\frac{3}{2}}=-\\left(16^{\\frac{3}{2}}\\right)",
+     "line": "خد بالك من الشكل: minus بره خالص، مش جوه bracket. يعني power على sixteen بس، وبعدين نحط minus.",
+     "start_sec": 0.0,
+     "duration_sec": 7.6
+    },
+    {
+     "katex": "16^{\\frac{3}{2}}=\\left(\\sqrt{16}\\right)^{3}=4^{3}",
+     "line": "sixteen to the one half equals square root equals four، وبعدين exponent three من numerator.",
+     "start_sec": 7.6,
+     "duration_sec": 7.16
+    },
+    {
+     "katex": "=-(64)=-64",
+     "line": "four cubed equals sixty four، ونحط minus اللي بره: minus sixty four، (c).",
+     "start_sec": 14.76,
+     "duration_sec": 9.08
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $27^{-\\frac{5}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "243"
+    },
+    {
+     "key": "b",
+     "katex": "-243"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{45}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$3^{5}=243$, not $45$. And the answer is not listed, so (d) is the correct key.",
+   "audio": "audio/problem-16.mp3",
+   "duration_sec": 40.24,
+   "steps": [
+    {
+     "katex": "27^{-\\frac{5}{3}}=\\left(3^{3}\\right)^{-\\frac{5}{3}}",
+     "line": "exponent negative، و base twenty seven equals three cubed. route: نفك twenty seven الأول، لأن كل حاجة هتبقى في صورة three.",
+     "start_sec": 0.0,
+     "duration_sec": 9.52
+    },
+    {
+     "katex": "=3^{-5}",
+     "line": "power فوق power: three times minus five over three equals minus five. يعني three to the minus five.",
+     "start_sec": 9.52,
+     "duration_sec": 8.56
+    },
+    {
+     "katex": "=\\dfrac{1}{243}",
+     "line": "negative exponent ينزل تحت: one over three to the five، و three to the five equals two hundred forty three، يعني one over two hundred forty three.",
+     "start_sec": 18.08,
+     "duration_sec": 11.24
+    },
+    {
+     "katex": "=\\dfrac{1}{3^{5}}=\\dfrac{1}{243}",
+     "line": "الشكل ده مش في الاختيارات، يبقى (d) None of these. اللي هيختار one over forty five يبقى عمل three times fifteen بدل three to the five.",
+     "start_sec": 29.32,
+     "duration_sec": 10.92
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $\\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{9}{4}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{81}{16}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac{81}{16}$ is the square, not the root: the exponent is $+\\\\frac12$.",
+   "audio": "audio/problem-17.mp3",
+   "duration_sec": 15.48,
+   "steps": [
+    {
+     "katex": "\\left(\\dfrac{9}{4}\\right)^{\\frac{1}{2}}",
+     "line": "fraction مرفوع لـ exponent one half. rule: exponent على numerator وعلى denominator، مش على fraction كوحدة.",
+     "start_sec": 0.0,
+     "duration_sec": 9.32
+    },
+    {
+     "katex": "=\\dfrac{\\sqrt{9}}{\\sqrt{4}}",
+     "line": "يبقى square root nine over square root four.",
+     "start_sec": 9.32,
+     "duration_sec": 3.72
+    },
+    {
+     "katex": "=\\dfrac{3}{2}",
+     "line": "three over two، (b).",
+     "start_sec": 13.04,
+     "duration_sec": 2.44
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "topic": "Rational exponents",
+   "question": "Evaluate: $\\left(\\dfrac{8}{343}\\right)^{-\\frac{2}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4}{49}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{49}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{49}{4}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac{4}{49}$ comes from applying the $-\\\\frac23$ as if it were $-1$ and then squaring wrongly.",
+   "audio": "audio/problem-18.mp3",
+   "duration_sec": 24.84,
+   "steps": [
+    {
+     "katex": "\\left(\\dfrac{8}{343}\\right)^{-\\frac{2}{3}}=\\left(\\dfrac{343}{8}\\right)^{\\frac{2}{3}}",
+     "line": "three حاجات في السؤال: fraction، exponent negative، و denominator الـ exponent three. نبدأ بالأسهل: negative exponent يقلب fraction.",
+     "start_sec": 0.0,
+     "duration_sec": 11.2
+    },
+    {
+     "katex": "=\\left(\\sqrt[3]{\\dfrac{343}{8}}\\right)^{2}=\\left(\\dfrac{7}{2}\\right)^{2}",
+     "line": "دلوقتي eight equals two cubed و three hundred forty three equals seven cubed، فالـ cube root بيسيب seven over two.",
+     "start_sec": 11.2,
+     "duration_sec": 9.84
+    },
+    {
+     "katex": "=\\dfrac{49}{4}",
+     "line": "نربع: forty nine over four، (d).",
+     "start_sec": 21.04,
+     "duration_sec": 3.8
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "topic": "Rational exponents",
+   "question": "Simplify, leaving only positive exponents: $\\left(a^{3}b^{-\\frac{1}{4}}\\right)^{\\frac{2}{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{a^{2}}{b^{\\frac{1}{6}}}"
+    },
+    {
+     "key": "b",
+     "katex": "a^{2}b^{\\frac{1}{6}}"
+    },
+    {
+     "key": "c",
+     "katex": "a^{\\frac{2}{3}}b^{\\frac{1}{6}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Multiplying $-\\\\frac14\\\\cdot\\\\frac23$ gives $-\\\\frac16$; a sign slip here is the whole question.",
+   "audio": "audio/problem-19.mp3",
+   "duration_sec": 30.4,
+   "steps": [
+    {
+     "katex": "\\left(a^{3}b^{-\\frac{1}{4}}\\right)^{\\frac{2}{3}}",
+     "line": "bracket مرفوع لـ fractional exponent. نفس rule power فوق power: نضرب exponents، والكسور تتضرب عادي.",
+     "start_sec": 0.0,
+     "duration_sec": 7.84
+    },
+    {
+     "katex": "=a^{2}b^{-\\frac{1}{6}}",
+     "line": "لل a: three times two thirds equals two. لل b: minus one quarter times two thirds equals minus one sixth.",
+     "start_sec": 7.84,
+     "duration_sec": 13.48
+    },
+    {
+     "katex": "=\\dfrac{a^{2}}{b^{\\frac{1}{6}}}",
+     "line": "b عليها negative exponent، فتنزل تحت denominator: a squared over b to the one sixth، (a).",
+     "start_sec": 21.32,
+     "duration_sec": 9.08
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "topic": "Rational exponents",
+   "question": "Simplify: $x^{\\frac{1}{2}}\\,x^{-\\frac{1}{6}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{-\\frac{1}{3}}"
+    },
+    {
+     "key": "b",
+     "katex": "x^{\\frac{2}{3}}"
+    },
+    {
+     "key": "c",
+     "katex": "x^{\\frac{1}{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Subtracting the fractions without a common denominator gives $x^{\\\\frac13}$ only by luck; write the sixths out.",
+   "audio": "audio/problem-20.mp3",
+   "duration_sec": 21.44,
+   "steps": [
+    {
+     "katex": "x^{\\frac{1}{2}}\\,x^{-\\frac{1}{6}}",
+     "line": "ضرب نفس base معناها جمع exponents. base واحد (x)، فالـ route واضح من أول نظرة.",
+     "start_sec": 0.0,
+     "duration_sec": 7.4
+    },
+    {
+     "katex": "x^{\\frac{1}{2}-\\frac{1}{6}}=x^{\\frac{3-1}{6}}=x^{\\frac{2}{6}}",
+     "line": "نجمع الـ two fractions: one half minus one sixth، denominator المشترك six: three over six minus one over six equals two over six.",
+     "start_sec": 7.4,
+     "duration_sec": 10.6
+    },
+    {
+     "katex": "=x^{\\frac{1}{3}}",
+     "line": "نختصر: x to the one third، (c).",
+     "start_sec": 18.0,
+     "duration_sec": 3.44
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[4]{81}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "9"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{81}{4}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "9 is the square root; the index is 4, so it is 3.",
+   "audio": "audio/problem-21.mp3",
+   "duration_sec": 23.8,
+   "steps": [
+    {
+     "katex": "\\sqrt[4]{81}",
+     "line": "index هنا four، يعني fourth root، مش square root. أول حاجة نبص على الرقم الصغير فوق علامة الـ root.",
+     "start_sec": 0.0,
+     "duration_sec": 8.96
+    },
+    {
+     "katex": "3^{4}=81",
+     "line": "نسأل: إيه العدد اللي لو ضربناه في نفسه four مرات يطلع eighty one؟ three to the four equals eighty one.",
+     "start_sec": 8.96,
+     "duration_sec": 8.92
+    },
+    {
+     "katex": "=3",
+     "line": "يبقى الجواب three، (a). اللي هيختار nine يبقى حسبها square root.",
+     "start_sec": 17.88,
+     "duration_sec": 5.92
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[3]{-512}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "8"
+    },
+    {
+     "key": "b",
+     "katex": "-8"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no real value}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Choosing 'no real value' is the trap: that rule belongs to even roots only.",
+   "audio": "audio/problem-22.mp3",
+   "duration_sec": 22.44,
+   "steps": [
+    {
+     "katex": "\\sqrt[3]{-512}",
+     "line": "index three، وده odd، و base negative. القاعدة: odd root بياخد negative عادي.",
+     "start_sec": 0.0,
+     "duration_sec": 7.6
+    },
+    {
+     "katex": "=-\\sqrt[3]{512}=-8",
+     "line": "five hundred twelve equals eight cubed، لأن eight times eight times eight equals five hundred twelve. وبما إن الـ index فردي، minus يطلع بره الـ root.",
+     "start_sec": 7.6,
+     "duration_sec": 11.84
+    },
+    {
+     "katex": "=-8",
+     "line": "الجواب minus eight، (b).",
+     "start_sec": 19.44,
+     "duration_sec": 3.0
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "topic": "Radicals and rationalising",
+   "question": "Evaluate: $\\sqrt[3]{1000}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "100"
+    },
+    {
+     "key": "b",
+     "katex": "10\\sqrt{10}"
+    },
+    {
+     "key": "c",
+     "katex": "10"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$10\\\\sqrt{10}$ is the square-root style answer; the index is 3.",
+   "audio": "audio/problem-23.mp3",
+   "duration_sec": 16.24,
+   "steps": [
+    {
+     "katex": "\\sqrt[3]{1000}",
+     "line": "cube root، فالسؤال: إيه العدد اللي مكعبه one thousand؟",
+     "start_sec": 0.0,
+     "duration_sec": 7.56
+    },
+    {
+     "katex": "1000=10^{3}",
+     "line": "one thousand equals ten times ten times ten، يعني ten cubed.",
+     "start_sec": 7.56,
+     "duration_sec": 6.12
+    },
+    {
+     "katex": "=10",
+     "line": "يبقى الجواب ten، (c).",
+     "start_sec": 13.68,
+     "duration_sec": 2.56
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $x>0$: $\\sqrt[3]{x^{8}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{2}\\sqrt[3]{x^{2}}"
+    },
+    {
+     "key": "b",
+     "katex": "x^{2}\\sqrt[3]{x}"
+    },
+    {
+     "key": "c",
+     "katex": "x^{4}\\sqrt[3]{x^{2}}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Taking $x^{4}$ out doubles the index: the exponent you pull out is $8/3$ rounded down.",
+   "audio": "audio/problem-24.mp3",
+   "duration_sec": 29.0,
+   "steps": [
+    {
+     "katex": "\\sqrt[3]{x^{8}}",
+     "line": "جوه الـ root exponent أكبر من الـ index. الـ route: نطلع أكبر integer من eight يقبل القسمة على three، ونفضل الباقي جوه.",
+     "start_sec": 0.0,
+     "duration_sec": 10.0
+    },
+    {
+     "katex": "=x^{\\frac{8}{3}}=x^{2+\\frac{2}{3}}=x^{2}\\,x^{\\frac{2}{3}}",
+     "line": "eight equals six plus two، و six يقبل القسمة على three، فـ x to the six يطلع منها x squared. والباقي x squared يفضل جوه الـ root.",
+     "start_sec": 10.0,
+     "duration_sec": 10.56
+    },
+    {
+     "katex": "=x^{2}\\sqrt[3]{x^{2}}",
+     "line": "الـ fractional exponent نكتبه root تاني: x squared times cube root of x squared، (a).",
+     "start_sec": 20.56,
+     "duration_sec": 8.44
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $y>0$: $\\sqrt{8y^{3}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4y\\sqrt{2y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "2\\sqrt{2y^{3}}"
+    },
+    {
+     "key": "d",
+     "katex": "2y\\sqrt{2y}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4y\\\\sqrt{2y}$: the 4 comes from squaring the 2 again.",
+   "audio": "audio/problem-25.mp3",
+   "duration_sec": 28.48,
+   "steps": [
+    {
+     "katex": "\\sqrt{8y^{3}}=\\sqrt{8}\\cdot\\sqrt{y^{3}}",
+     "line": "عندنا number و variable جوه square root. نفصلهم: الـ number لوحده والـ variable لوحده.",
+     "start_sec": 0.0,
+     "duration_sec": 6.44
+    },
+    {
+     "katex": "=2\\sqrt{2}\\cdot y\\sqrt{y}",
+     "line": "eight equals four times two، فـ square root eight equals two square root two. و y cubed equals y squared times y، فـ square root y cubed equals y square root y.",
+     "start_sec": 6.44,
+     "duration_sec": 14.84
+    },
+    {
+     "katex": "=2y\\sqrt{2y}",
+     "line": "نجمع اللي بره مع بعض واللي جوه مع بعض: two y square root of two y، (d).",
+     "start_sec": 21.28,
+     "duration_sec": 7.2
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{6}{\\sqrt{x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "6\\sqrt{x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{6\\sqrt{x}}{x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{\\sqrt{6x}}{x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$6\\\\sqrt{x}$ alone changes the value: you must multiply top and bottom by the same thing.",
+   "audio": "audio/problem-26.mp3",
+   "duration_sec": 25.96,
+   "steps": [
+    {
+     "katex": "\\dfrac{6}{\\sqrt{x}}",
+     "line": "كلمة rationalise معناها: ممنوع root في denominator. والـ route: نضرب فوق وتحت في نفس الحاجة اللي تخلص منه.",
+     "start_sec": 0.0,
+     "duration_sec": 8.32
+    },
+    {
+     "katex": "=\\dfrac{6}{\\sqrt{x}}\\cdot\\dfrac{\\sqrt{x}}{\\sqrt{x}}",
+     "line": "عشان نخلص من square root x تحت، نضرب فوق وتحت في square root x. ده مسموح لأنه one.",
+     "start_sec": 8.32,
+     "duration_sec": 7.04
+    },
+    {
+     "katex": "=\\dfrac{6\\sqrt{x}}{x}",
+     "line": "تحت: square root x times square root x equals x. فوق: six square root x. يبقى six square root x over x، (b).",
+     "start_sec": 15.36,
+     "duration_sec": 10.6
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{9}{\\sqrt[3]{2x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{9\\sqrt[3]{2x}}{2x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{9\\sqrt[3]{4x}}{2x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{9\\sqrt[3]{4x^{2}}}{2x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Multiplying by $\\\\sqrt[3]{2x}$ leaves $\\\\sqrt[3]{4x^{2}}$ in the denominator: you need the exponent to reach the index.",
+   "audio": "audio/problem-27.mp3",
+   "duration_sec": 33.32,
+   "steps": [
+    {
+     "katex": "\\dfrac{9}{\\sqrt[3]{2x}}",
+     "line": "cube root في denominator. هنا مش هنضرب في cube root two x زي ما بنعمل مع square root، لأننا محتاجين exponent يوصل three.",
+     "start_sec": 0.0,
+     "duration_sec": 10.6
+    },
+    {
+     "katex": "=\\dfrac{9}{\\sqrt[3]{2x}}\\cdot\\dfrac{\\sqrt[3]{4x^{2}}}{\\sqrt[3]{4x^{2}}}",
+     "line": "اللي جوه cube root two x أسّه one، ومحتاجين three. يبقى نضرب في cube root of (two x) squared equals cube root four x squared.",
+     "start_sec": 10.6,
+     "duration_sec": 10.96
+    },
+    {
+     "katex": "=\\dfrac{9\\sqrt[3]{4x^{2}}}{2x}",
+     "line": "تحت: cube root eight x cubed equals two x. فوق: nine cube root four x squared. يبقى nine cube root four x squared over two x، (c).",
+     "start_sec": 21.56,
+     "duration_sec": 11.76
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}+2\\sqrt{y}\\right)}{x+4y}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-2y}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "The square of $2\\\\sqrt{y}$ is $4y$, not $2y$.",
+   "audio": "audio/problem-28.mp3",
+   "duration_sec": 37.84,
+   "steps": [
+    {
+     "katex": "\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}",
+     "line": "denominator sum فيه root. هنا ممنوع نضرب في square root x minus two square root y من غير ما نفكر: القاعدة اسمها conjugate، يعني نفس الـ two terms بـ opposite sign.",
+     "start_sec": 0.0,
+     "duration_sec": 12.72
+    },
+    {
+     "katex": "=\\dfrac{4}{\\sqrt{x}+2\\sqrt{y}}\\cdot\\dfrac{\\sqrt{x}-2\\sqrt{y}}{\\sqrt{x}-2\\sqrt{y}}",
+     "line": "نضرب فوق وتحت في الـ conjugate: square root x minus two square root y.",
+     "start_sec": 12.72,
+     "duration_sec": 6.16
+    },
+    {
+     "katex": "=\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}",
+     "line": "تحت: square root x، الكل squared، minus two square root y، الكل squared، equals x minus four y. difference of two squares، و الـ roots بتختفي.",
+     "start_sec": 18.88,
+     "duration_sec": 12.88
+    },
+    {
+     "katex": "=\\dfrac{4\\left(\\sqrt{x}-2\\sqrt{y}\\right)}{x-4y}",
+     "line": "يعني (c). لو ضربت في نفس الـ sign، الـ root مش هيروح، وده أشهر غلطة.",
+     "start_sec": 31.76,
+     "duration_sec": 6.08
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "topic": "Radicals and rationalising",
+   "question": "Rationalise the denominator: $\\dfrac{10}{3-5\\sqrt{x}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{10\\left(3-5\\sqrt{x}\\right)}{9-25x}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9+25x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$9+25x$ in the denominator: the conjugate always produces a difference of squares.",
+   "audio": "audio/problem-29.mp3",
+   "duration_sec": 28.28,
+   "steps": [
+    {
+     "katex": "\\dfrac{10}{3-5\\sqrt{x}}",
+     "line": "denominator فيه subtraction و root. نفس الـ pattern: conjugate، والـ sign الوسطى تتعكس.",
+     "start_sec": 0.0,
+     "duration_sec": 7.72
+    },
+    {
+     "katex": "=\\dfrac{10}{3-5\\sqrt{x}}\\cdot\\dfrac{3+5\\sqrt{x}}{3+5\\sqrt{x}}",
+     "line": "الـ conjugate هنا three plus five square root x.",
+     "start_sec": 7.72,
+     "duration_sec": 4.88
+    },
+    {
+     "katex": "=\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}",
+     "line": "تحت: nine minus twenty five x، لأن five square root x، الكل squared، equals twenty five x. فوق: ten times three plus five square root x.",
+     "start_sec": 12.6,
+     "duration_sec": 14.16
+    },
+    {
+     "katex": "=\\dfrac{10\\left(3+5\\sqrt{x}\\right)}{9-25x}",
+     "line": "يعني (a).",
+     "start_sec": 26.76,
+     "duration_sec": 1.52
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "topic": "Radicals and rationalising",
+   "question": "Simplify, assume $x,y,z>0$: $\\sqrt[4]{4x^{3}y}\\cdot\\sqrt[4]{8x^{2}y^{3}z^{5}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "4xyz\\sqrt[4]{2xz}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "2xyz\\sqrt[4]{xz}"
+    },
+    {
+     "key": "d",
+     "katex": "2xyz\\sqrt[4]{2xz}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\sqrt[4]{32}$ is $2\\\\sqrt[4]{2}$, not $4\\\\sqrt[4]{2}$: $16=2^{4}$ gives one 2 out, and 32 has five 2s.",
+   "audio": "audio/problem-30.mp3",
+   "duration_sec": 31.52,
+   "steps": [
+    {
+     "katex": "\\sqrt[4]{4x^{3}y}\\cdot\\sqrt[4]{8x^{2}y^{3}z^{5}}=\\sqrt[4]{32x^{5}y^{4}z^{5}}",
+     "line": "نفس الـ index (four) في الاتنين، فالقاعدة: نضرب اللي جوه مع بعض تحت one root.",
+     "start_sec": 0.0,
+     "duration_sec": 6.2
+    },
+    {
+     "katex": "=\\sqrt[4]{16\\cdot 2\\cdot x^{4}\\cdot x\\cdot y^{4}\\cdot z^{4}\\cdot z}",
+     "line": "دلوقتي نطلع كل حاجة أسها four أو أكتر: thirty two equals sixteen times two فـ two يطلع منها، و y to the four تطلع y كاملة، و x to the five equals x to the four times x، و z to the five equals z to the four times z.",
+     "start_sec": 6.2,
+     "duration_sec": 17.6
+    },
+    {
+     "katex": "=2xyz\\sqrt[4]{2xz}",
+     "line": "نطلع: two x y z بره، ونفضل fourth root two x z جوه.",
+     "start_sec": 23.8,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "=2xyz\\sqrt[4]{2xz}",
+     "line": "يعني (d).",
+     "start_sec": 30.28,
+     "duration_sec": 1.24
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Perform the operation: $(4x^{6}-3x)(4x^{6}+3x)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "16x^{12}+9x^{2}"
+    },
+    {
+     "key": "b",
+     "katex": "16x^{12}-24x^{7}+9x^{2}"
+    },
+    {
+     "key": "c",
+     "katex": "16x^{12}-9x^{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$16x^{12}+9x^{2}$ comes from forgetting the middle terms cancel.",
+   "audio": "audio/problem-31.mp3",
+   "duration_sec": 40.12,
+   "steps": [
+    {
+     "katex": "(4x^{6}-3x)(4x^{6}+3x)",
+     "line": "أول حاجة نبص على الشكل: two brackets، الأول فيه minus والتاني فيه plus، ونفس الـ two terms. ده difference of two squares، مش محتاج multiplication كاملة.",
+     "start_sec": 0.0,
+     "duration_sec": 11.04
+    },
+    {
+     "katex": "=A^{2}-B^{2},\\quad A=4x^{6},\\;B=3x",
+     "line": "القاعدة: A minus B times A plus B equals A squared minus B squared. الـ middle terms بيتشالوا مع بعض.",
+     "start_sec": 11.04,
+     "duration_sec": 8.68
+    },
+    {
+     "katex": "=16x^{12}-9x^{2}",
+     "line": "نربع كل term: four x to the six، الكل squared، equals sixteen x to the twelve، و three x، الكل squared، equals nine x squared.",
+     "start_sec": 19.72,
+     "duration_sec": 12.8
+    },
+    {
+     "katex": "=16x^{12}-9x^{2}",
+     "line": "يعني (c). لو ضربت الـ four terms هتوصل لنفس الحاجة، بس في وقت أكتر وفرصة غلط أكبر.",
+     "start_sec": 32.52,
+     "duration_sec": 7.6
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Factor completely: $x^{2}-2x-8$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(x+4)(x-2)"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "(x-8)(x+1)"
+    },
+    {
+     "key": "d",
+     "katex": "(x-4)(x+2)"
+    }
+   ],
+   "correct": "d",
+   "trap": "$(x+4)(x-2)$ gives $+2x$: the middle sign belongs to the larger number.",
+   "audio": "audio/problem-32.mp3",
+   "duration_sec": 31.72,
+   "steps": [
+    {
+     "katex": "x^{2}-2x-8",
+     "line": "مفيش common factor بين الـ three terms، فالـ route هو factoring بحدين. نسأل سؤالين: إيه الـ two numbers اللي product بتاعهم minus eight و sum بتاعهم minus two؟",
+     "start_sec": 0.0,
+     "duration_sec": 11.96
+    },
+    {
+     "katex": "(x-4)(x+2)",
+     "line": "الضرب negative يبقى الـ signs مختلفة. الفرق بينهم two، فالـ two numbers four و two، والكبير ياخد sign الوسط: minus four.",
+     "start_sec": 11.96,
+     "duration_sec": 9.44
+    },
+    {
+     "katex": "x^{2}+2x-4x-8=x^{2}-2x-8",
+     "line": "نتأكد بالضرب: x squared plus two x minus four x minus eight equals x squared minus two x minus eight. مظبوط.",
+     "start_sec": 21.4,
+     "duration_sec": 10.32
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Reduce to lowest terms: $\\dfrac{x^{2}+6x+9}{x^{2}-9}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x-3}{x+3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{(x+3)^{2}}{x-3}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x+3}{x-3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Leaving $(x+3)^{2}$ on top means you cancelled only one of the two factors.",
+   "audio": "audio/problem-33.mp3",
+   "duration_sec": 31.44,
+   "steps": [
+    {
+     "katex": "\\dfrac{x^{2}+6x+9}{x^{2}-9}",
+     "line": "fraction فيه quadratic فوق و quadratic تحت. أول قرار: ممنوع نختصر terms، لازم factoring للاتنين الأول.",
+     "start_sec": 0.0,
+     "duration_sec": 9.0
+    },
+    {
+     "katex": "=\\dfrac{(x+3)(x+3)}{(x-3)(x+3)}",
+     "line": "فوق perfect square: x plus three، الكل squared. تحت difference of two squares: x minus three times x plus three.",
+     "start_sec": 9.0,
+     "duration_sec": 10.88
+    },
+    {
+     "katex": "=\\dfrac{x+3}{x-3},\\quad x\\neq -3",
+     "line": "x plus three مرة واحدة بتتشال من فوق ومن تحت، بشرط x not equal minus three. يفضل x plus three over x minus three.",
+     "start_sec": 19.88,
+     "duration_sec": 11.56
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "topic": "Polynomials, factoring and rational expressions",
+   "question": "Reduce to lowest terms: $\\dfrac{2x^{2}-x-28}{20-x-x^{2}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{2x+7}{x+5}"
+    },
+    {
+     "key": "b",
+     "katex": "-\\dfrac{2x+7}{x+5}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{2x-7}{x-5}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "(a) is the answer if you drop the minus that comes from rewriting $20-x-x^{2}$.",
+   "audio": "audio/problem-34.mp3",
+   "duration_sec": 49.52,
+   "steps": [
+    {
+     "katex": "\\dfrac{2x^{2}-x-28}{20-x-x^{2}}",
+     "line": "الشكل ده أخطر من اللي قبله: الـ denominator مكتوب بترتيب مقلوب، وفيه coefficient two فوق. نبدأ بالـ factoring.",
+     "start_sec": 0.0,
+     "duration_sec": 8.44
+    },
+    {
+     "katex": "2x^{2}-x-28=(2x+7)(x-4)",
+     "line": "فوق: عايزين two numbers product بتاعهم two times minus twenty eight equals minus fifty six و sum بتاعهم minus one، يعني seven و minus eight. يبقى two x plus seven times x minus four.",
+     "start_sec": 8.44,
+     "duration_sec": 15.2
+    },
+    {
+     "katex": "20-x-x^{2}=-(x+5)(x-4)",
+     "line": "تحت: نرتبه ونطلع minus بره: twenty minus x minus x squared equals minus x squared plus x minus twenty، equals minus x plus five times x minus four.",
+     "start_sec": 23.64,
+     "duration_sec": 15.08
+    },
+    {
+     "katex": "=-\\dfrac{2x+7}{x+5}",
+     "line": "x minus four يتشال، ونفضل minus two x plus seven over x plus five. الـ minus اللي طلع من الترتيب هو اللي بيفرق بين (a) و (b).",
+     "start_sec": 38.72,
+     "duration_sec": 10.8
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $4(z+2)-1>5-7(4-z)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-\\infty,10)"
+    },
+    {
+     "key": "b",
+     "katex": "(10,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(-\\infty,-10)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "The minus in front of $-7(4-z)$ makes $+7z$; a sign slip here reverses the answer.",
+   "audio": "audio/problem-35.mp3",
+   "duration_sec": 46.64,
+   "steps": [
+    {
+     "katex": "4(z+2)-1>5-7(4-z)",
+     "line": "inequality خطية. الـ route: نفك brackets، نجمع z في ناحية والأرقام في ناحية، وبعدين نقسم.",
+     "start_sec": 0.0,
+     "duration_sec": 8.84
+    },
+    {
+     "katex": "4z+7>7z-23",
+     "line": "نفك: four z plus eight minus one greater than five minus twenty eight plus seven z، يعني four z plus seven greater than seven z minus twenty three.",
+     "start_sec": 8.84,
+     "duration_sec": 14.72
+    },
+    {
+     "katex": "30>3z\\;\\Rightarrow\\; z<10",
+     "line": "ننقل: seven plus twenty three greater than seven z minus four z، يعني thirty greater than three z، يعني z less than ten.",
+     "start_sec": 23.56,
+     "duration_sec": 13.52
+    },
+    {
+     "katex": "z\\in(-\\infty,10)",
+     "line": "بالـ interval: من minus infinity لـ ten، و ten مش داخلة لأن العلامة less than تمامًا. يعني (minus infinity, ten)، (a).",
+     "start_sec": 37.08,
+     "duration_sec": 9.56
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $-1<4x+2<10$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[-\\dfrac{3}{4},2\\right]"
+    },
+    {
+     "key": "b",
+     "katex": "\\left(-\\dfrac{3}{4},2\\right)"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(-2,\\dfrac{3}{4}\\right)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Open or closed brackets: the inequality is strict on both sides, so both ends are excluded.",
+   "audio": "audio/problem-36.mp3",
+   "duration_sec": 29.88,
+   "steps": [
+    {
+     "katex": "-1<4x+2<10",
+     "line": "الشكل ده compound inequality: العدد bounded بين two. الـ route: نشتغل على الـ three sides مع بعض.",
+     "start_sec": 0.0,
+     "duration_sec": 8.8
+    },
+    {
+     "katex": "-3<4x<8",
+     "line": "نطرح two من الـ three: minus three less than four x less than eight.",
+     "start_sec": 8.8,
+     "duration_sec": 6.44
+    },
+    {
+     "katex": "-\\dfrac{3}{4}<x<2",
+     "line": "نقسم على four (positive، فالعلامات ما تتغيرش): minus three over four less than x less than two.",
+     "start_sec": 15.24,
+     "duration_sec": 7.72
+    },
+    {
+     "katex": "x\\in\\left(-\\dfrac{3}{4},2\\right)",
+     "line": "الـ two endpoints مش داخلين، فالـ interval open: (minus three quarters, two)، (b).",
+     "start_sec": 22.96,
+     "duration_sec": 6.92
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Solve and give the interval: $8\\le 3-5z<12$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[-\\dfrac{9}{5},-1\\right)"
+    },
+    {
+     "key": "b",
+     "katex": "\\left(-1,-\\dfrac{9}{5}\\right]"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(-\\dfrac{9}{5},-1\\right]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Forgetting to flip: without the flip you get $[-9/5,-1)$ or something that is not even an interval.",
+   "audio": "audio/problem-37.mp3",
+   "duration_sec": 43.76,
+   "steps": [
+    {
+     "katex": "8\\le 3-5z<12",
+     "line": "compound inequality تاني، بس هنا فيه coefficient negative للـ z. ده اللي بيخلي السؤال مش سهل.",
+     "start_sec": 0.0,
+     "duration_sec": 6.96
+    },
+    {
+     "katex": "5\\le -5z<9",
+     "line": "نطرح three من الـ three: five less than or equal to minus five z less than nine.",
+     "start_sec": 6.96,
+     "duration_sec": 8.6
+    },
+    {
+     "katex": "-1\\ge z>-\\dfrac{9}{5}",
+     "line": "دلوقتي نقسم على minus five، والـ division على negative بتقلب الـ two signs. من five less than or equal to minus five z less than nine يبقى minus one greater than or equal to z greater than minus nine over five.",
+     "start_sec": 15.56,
+     "duration_sec": 16.12
+    },
+    {
+     "katex": "z\\in\\left(-\\dfrac{9}{5},-1\\right]",
+     "line": "نرتبها بالشكل المعتاد: minus nine over five less than z less than or equal to minus one. يعني (minus nine over five, minus one]، (c).",
+     "start_sec": 31.68,
+     "duration_sec": 12.08
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "If $0\\le x<3$, find $a$ and $b$ such that $a\\le 4x+1<b$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "a=1,\\ b=13"
+    },
+    {
+     "key": "b",
+     "katex": "a=0,\\ b=12"
+    },
+    {
+     "key": "c",
+     "katex": "a=1,\\ b=12"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$b=12$ comes from forgetting the $+1$ on the upper end.",
+   "audio": "audio/problem-38.mp3",
+   "duration_sec": 30.6,
+   "steps": [
+    {
+     "katex": "0\\le x<3",
+     "line": "السؤال مش بيقول حل الـ inequality، بيقول: عندك range للـ x، عايز نفس الـ range للـ expression. الـ route: نطبّق نفس الـ operations على الـ two sides.",
+     "start_sec": 0.0,
+     "duration_sec": 11.04
+    },
+    {
+     "katex": "0\\le 4x<12",
+     "line": "نضرب في four: zero less than or equal to four x less than twelve.",
+     "start_sec": 11.04,
+     "duration_sec": 6.64
+    },
+    {
+     "katex": "1\\le 4x+1<13",
+     "line": "نضيف one: one less than or equal to four x plus one less than thirteen، يبقى a equals one و b equals thirteen، (a).",
+     "start_sec": 17.68,
+     "duration_sec": 12.92
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Is $z=4$ a solution of $6z-z^{2}\\ge z^{2}+3$ ?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{Yes}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{No}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{Only if } z>0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Solving the inequality instead of substituting wastes the whole question, and gives a set, not a yes or no.",
+   "audio": "audio/problem-39.mp3",
+   "duration_sec": 32.52,
+   "steps": [
+    {
+     "katex": "6z-z^{2}\\ge z^{2}+3,\\quad z=4",
+     "line": "سؤال من نوع is it a solution: ممنوع نحل الـ inequality. الـ route: نعوّض بالـ number ونشوف اللي بيحصل.",
+     "start_sec": 0.0,
+     "duration_sec": 7.24
+    },
+    {
+     "katex": "6(4)-4^{2}=24-16=8",
+     "line": "الشمال: six times four minus four squared equals twenty four minus sixteen equals eight.",
+     "start_sec": 7.24,
+     "duration_sec": 9.56
+    },
+    {
+     "katex": "4^{2}+3=19",
+     "line": "اليمين: four squared plus three equals sixteen plus three equals nineteen.",
+     "start_sec": 16.8,
+     "duration_sec": 7.72
+    },
+    {
+     "katex": "8\\ge 19\\ \\text{false}",
+     "line": "هل eight greater than or equal to nineteen؟ لأ. يبقى z equals four مش solution، (b).",
+     "start_sec": 24.52,
+     "duration_sec": 8.0
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "topic": "Intervals, linear and compound inequalities",
+   "question": "Is $t=7$ a solution of $t^{2}+3t-10=4+8t$ ?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{No}"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{Only if } t\\neq 0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{Yes}"
+    }
+   ],
+   "correct": "d",
+   "trap": "Both sides giving 60 is the point: a solution needs equality, and you have it.",
+   "audio": "audio/problem-40.mp3",
+   "duration_sec": 27.2,
+   "steps": [
+    {
+     "katex": "t^{2}+3t-10=4+8t,\\quad t=7",
+     "line": "نفس نوع اللي قبله: substitution، مش solving. الفرق إن دي equation مش inequality.",
+     "start_sec": 0.0,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "7^{2}+3(7)-10=49+21-10=60",
+     "line": "الشمال: forty nine plus twenty one minus ten equals sixty.",
+     "start_sec": 6.52,
+     "duration_sec": 6.52
+    },
+    {
+     "katex": "4+8(7)=60",
+     "line": "اليمين: four plus fifty six equals sixty.",
+     "start_sec": 13.04,
+     "duration_sec": 4.76
+    },
+    {
+     "katex": "60=60\\ \\text{true}",
+     "line": "الاتنين sixty، يبقى أيوه solution، (d). لاحظ إن الرقم seven طلع في الـ two sides، وده اللي بيخلي السؤال يبان مش واضح.",
+     "start_sec": 17.8,
+     "duration_sec": 9.4
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $-x^{2}-5x+6>0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-\\infty,-6)\\cup(1,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "(-1,6)"
+    },
+    {
+     "key": "c",
+     "katex": "(-6,1)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Solving it without flipping gives the outside region $(-\\\\infty,-6)\\\\cup(1,\\\\infty)$, the exact opposite.",
+   "audio": "audio/problem-41.mp3",
+   "duration_sec": 46.0,
+   "steps": [
+    {
+     "katex": "-x^{2}-5x+6>0",
+     "line": "أول حاجة: x squared coefficient بتاعه minus one. قبل أي factoring، نضرب في minus one عشان نبقى في الشكل المريح، وده بيقلب العلامة.",
+     "start_sec": 0.0,
+     "duration_sec": 10.52
+    },
+    {
+     "katex": "x^{2}+5x-6<0",
+     "line": "نضرب في minus one: x squared plus five x minus six less than zero. خد بالك: العلامة اتقلبت.",
+     "start_sec": 10.52,
+     "duration_sec": 10.24
+    },
+    {
+     "katex": "(x+6)(x-1)<0",
+     "line": "نفك: two numbers product بتاعهم minus six و sum بتاعهم five، يعني six و minus one. يبقى x plus six times x minus one less than zero.",
+     "start_sec": 20.76,
+     "duration_sec": 12.92
+    },
+    {
+     "katex": "x\\in(-6,1)",
+     "line": "الـ roots: minus six و one. الـ product negative بينهم، لأن الشكل U و x squared positive. يبقى minus six less than x less than one، (c).",
+     "start_sec": 33.68,
+     "duration_sec": 12.32
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $x^{2}-8x+16>0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "b",
+     "katex": "x\\neq 4"
+    },
+    {
+     "key": "c",
+     "katex": "x>4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering $\\\\mathbb{R}$: the square is zero at $x=4$, and the inequality is strict.",
+   "audio": "audio/problem-42.mp3",
+   "duration_sec": 28.6,
+   "steps": [
+    {
+     "katex": "x^{2}-8x+16>0",
+     "line": "نفك الأول: ده perfect square، لأن sixteen equals four squared و eight equals two times four.",
+     "start_sec": 0.0,
+     "duration_sec": 8.2
+    },
+    {
+     "katex": "(x-4)^{2}>0",
+     "line": "يبقى x minus four، الكل squared، greater than zero. أي square دايمًا greater than or equal to zero، فالحالة الوحيدة اللي مش greater than zero هي لما equals zero.",
+     "start_sec": 8.2,
+     "duration_sec": 14.08
+    },
+    {
+     "katex": "x\\neq 4",
+     "line": "الـ square equals zero بس عند x equals four. فكل الأعداد ماعدا four بتحقق.",
+     "start_sec": 22.28,
+     "duration_sec": 6.32
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "Solve: $-9x^{2}+29x-6\\ge 0$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\left[\\dfrac{2}{9},3\\right]"
+    },
+    {
+     "key": "b",
+     "katex": "\\left[-3,-\\dfrac{2}{9}\\right]"
+    },
+    {
+     "key": "c",
+     "katex": "\\left(\\dfrac{2}{9},3\\right)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[-3,-\\\\frac29]$ comes from using $+3$ and $-\\\\frac29$: check the signs by multiplying the factors back out.",
+   "audio": "audio/problem-43.mp3",
+   "duration_sec": 34.4,
+   "steps": [
+    {
+     "katex": "-9x^{2}+29x-6\\ge 0",
+     "line": "coefficient x squared negative تاني، فنضرب في minus one ونقلب العلامة.",
+     "start_sec": 0.0,
+     "duration_sec": 5.8
+    },
+    {
+     "katex": "9x^{2}-29x+6\\le 0\\;\\Rightarrow\\;(9x-2)(x-3)\\le 0",
+     "line": "يبقى nine x squared minus twenty nine x plus six less than or equal to zero. نفك: nine x squared minus twenty nine x plus six equals nine x minus two times x minus three.",
+     "start_sec": 5.8,
+     "duration_sec": 15.72
+    },
+    {
+     "katex": "\\dfrac{2}{9}\\le x\\le 3",
+     "line": "الـ roots: x equals two over nine و x equals three. الـ product less than or equal to zero بينهم، والـ two endpoints داخلين لأن العلامة less than or equal to.",
+     "start_sec": 21.52,
+     "duration_sec": 12.88
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "topic": "Quadratics and quadratic inequalities",
+   "question": "The solutions of the quadratic equation $2x^{2}-9x+10=0$ are:",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2 \\text{ and } 4"
+    },
+    {
+     "key": "b",
+     "katex": "2,\\ \\dfrac{5}{2}\\text{ and }-\\dfrac{5}{2}"
+    },
+    {
+     "key": "c",
+     "katex": "1 \\text{ and } 5"
+    },
+    {
+     "key": "d",
+     "katex": "2 \\text{ and } \\dfrac{5}{2}"
+    }
+   ],
+   "correct": "d",
+   "trap": "(d) has three roots: a quadratic cannot have three.",
+   "audio": "audio/problem-44.mp3",
+   "duration_sec": 38.68,
+   "steps": [
+    {
+     "katex": "2x^{2}-9x+10=0",
+     "line": "quadratic equation، يبقى solution set فيها على الأكثر two solutions. الاختيار (d) فيه three، فده مستبعد من الأول.",
+     "start_sec": 0.0,
+     "duration_sec": 8.64
+    },
+    {
+     "katex": "2x^{2}-5x-4x+10=0",
+     "line": "نجرب factoring: عايزين two numbers product بتاعهم two times ten equals twenty و sum بتاعهم minus nine. الـ two numbers minus five و minus four.",
+     "start_sec": 8.64,
+     "duration_sec": 12.76
+    },
+    {
+     "katex": "(2x-5)(x-2)=0",
+     "line": "نجمّع: x times two x minus five minus two times two x minus five equals zero، يعني two x minus five times x minus two equals zero.",
+     "start_sec": 21.4,
+     "duration_sec": 11.24
+    },
+    {
+     "katex": "x=\\dfrac{5}{2}\\ \\text{or}\\ x=2",
+     "line": "يبقى x equals five over two أو x equals two، (d).",
+     "start_sec": 32.64,
+     "duration_sec": 6.04
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "topic": "Absolute value",
+   "question": "Solve: $|x-2|=6$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\{4,-8\\}"
+    },
+    {
+     "key": "b",
+     "katex": "\\{-4,8\\}"
+    },
+    {
+     "key": "c",
+     "katex": "\\{8\\}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Taking only the positive case: the absolute value kills the sign, so both cases exist.",
+   "audio": "audio/problem-45.mp3",
+   "duration_sec": 36.08,
+   "steps": [
+    {
+     "katex": "|x-2|=6",
+     "line": "absolute value equation. القاعدة: absolute value of A equals positive number معناها A equals الـ number أو A equals minus نفسه. two cases، مش one case.",
+     "start_sec": 0.0,
+     "duration_sec": 14.08
+    },
+    {
+     "katex": "x-2=6\\;\\Rightarrow\\;x=8",
+     "line": "case الأولى: x minus two equals six، يعني x equals eight.",
+     "start_sec": 14.08,
+     "duration_sec": 6.48
+    },
+    {
+     "katex": "x-2=-6\\;\\Rightarrow\\;x=-4",
+     "line": "case التانية: x minus two equals minus six، يعني x equals minus four.",
+     "start_sec": 20.56,
+     "duration_sec": 7.72
+    },
+    {
+     "katex": "x\\in\\{-4,8\\}",
+     "line": "الـ two solutions: {minus four, eight}، (b). اللي يختار {eight} بس يبقى نسي case التانية.",
+     "start_sec": 28.28,
+     "duration_sec": 7.8
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "topic": "Absolute value",
+   "question": "Solve: $3\\left|\\dfrac{1}{2}x+2\\right|+6<15$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(-10,2)"
+    },
+    {
+     "key": "b",
+     "katex": "(-2,10)"
+    },
+    {
+     "key": "c",
+     "katex": "(-5,1)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(-5,1)$ is the answer you get if you forget to multiply by 2 at the end.",
+   "audio": "audio/problem-46.mp3",
+   "duration_sec": 43.24,
+   "steps": [
+    {
+     "katex": "3\\left|\\dfrac{1}{2}x+2\\right|+6<15",
+     "line": "inequality فيها absolute value ومضروبة في three وزايد six. الـ route: نعزل الـ absolute value لوحده الأول، وبعدين نفك.",
+     "start_sec": 0.0,
+     "duration_sec": 9.6
+    },
+    {
+     "katex": "\\left|\\dfrac{1}{2}x+2\\right|<3",
+     "line": "نطرح six: three absolute value less than nine، ونقسم على three: absolute value of one half x plus two less than three.",
+     "start_sec": 9.6,
+     "duration_sec": 10.36
+    },
+    {
+     "katex": "-3<\\dfrac{1}{2}x+2<3",
+     "line": "less than positive number معناها bounded بينه وبين minus نفسه: minus three less than one half x plus two less than three.",
+     "start_sec": 19.96,
+     "duration_sec": 10.8
+    },
+    {
+     "katex": "-10<x<2",
+     "line": "نطرح two: minus five less than one half x less than one، ونضرب في two: minus ten less than x less than two، (a).",
+     "start_sec": 30.76,
+     "duration_sec": 12.48
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "topic": "Absolute value",
+   "question": "Solve: $2|x-9|+6>6$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "b",
+     "katex": "(-\\infty,9)\\cup(9,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(9,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering $\\\\mathbb{R}$: at $x=9$ the value is 0, and the inequality is strict.",
+   "audio": "audio/problem-47.mp3",
+   "duration_sec": 33.92,
+   "steps": [
+    {
+     "katex": "2|x-9|+6>6",
+     "line": "نعزل الـ absolute value الأول: نطرح six من الـ two sides.",
+     "start_sec": 0.0,
+     "duration_sec": 4.96
+    },
+    {
+     "katex": "|x-9|>0",
+     "line": "يبقى two absolute value of x minus nine greater than zero، ونقسم على two: absolute value of x minus nine greater than zero.",
+     "start_sec": 4.96,
+     "duration_sec": 9.52
+    },
+    {
+     "katex": "x\\neq 9",
+     "line": "absolute value دايمًا greater than or equal to zero، فمتى تكون greater than zero تمامًا؟ لما اللي جوه مش zero. يعني x not equal nine.",
+     "start_sec": 14.48,
+     "duration_sec": 10.36
+    },
+    {
+     "katex": "x\\in(-\\infty,9)\\cup(9,\\infty)",
+     "line": "بالـ interval: كل الأعداد ماعدا nine، يعني (minus infinity, nine) union (nine, infinity)، (b).",
+     "start_sec": 24.84,
+     "duration_sec": 9.08
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "topic": "Absolute value",
+   "question": "Solve: $|x^{2}+1|=2x$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "x=\\pm 1"
+    },
+    {
+     "key": "c",
+     "katex": "\\text{no solution}"
+    },
+    {
+     "key": "d",
+     "katex": "x=1"
+    }
+   ],
+   "correct": "d",
+   "trap": "$x=-1$ looks tempting by symmetry, but the right-hand side $2x$ would be negative.",
+   "audio": "audio/problem-48.mp3",
+   "duration_sec": 46.88,
+   "steps": [
+    {
+     "katex": "|x^{2}+1|=2x",
+     "line": "absolute value equation، بس اللي جوه quadratic. قبل ما نفك two cases، نسأل سؤال بيوفر وقت: sign x squared plus one إيه؟",
+     "start_sec": 0.0,
+     "duration_sec": 11.2
+    },
+    {
+     "katex": "x^{2}+1=2x,\\quad x\\ge 0",
+     "line": "x squared plus one دايمًا positive، فالـ absolute value مالهاش لازمة هنا. ونفس الوقت لازم two x greater than or equal to zero عشان يساوي value positive.",
+     "start_sec": 11.2,
+     "duration_sec": 11.44
+    },
+    {
+     "katex": "(x-1)^{2}=0\\;\\Rightarrow\\;x=1",
+     "line": "نرتب: x squared minus two x plus one equals zero، يعني x minus one، الكل squared، equals zero، يعني x equals one.",
+     "start_sec": 22.64,
+     "duration_sec": 10.76
+    },
+    {
+     "katex": "x=1",
+     "line": "نتأكد: one squared plus one equals two و two times one equals two. مظبوط، (d). case التانية x squared plus one equals minus two x مالهاش real solution.",
+     "start_sec": 33.4,
+     "duration_sec": 13.48
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "topic": "Absolute value",
+   "question": "Solve: $1\\le|x-1|\\le 3$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[-2,0]"
+    },
+    {
+     "key": "b",
+     "katex": "[-4,-2]\\cup[0,2]"
+    },
+    {
+     "key": "c",
+     "katex": "[-2,0]\\cup[2,4]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$[-2,4]$ ignores the lower bound and fills the gap around $x=1$, where $|x-1|=0$.",
+   "audio": "audio/problem-49.mp3",
+   "duration_sec": 69.72,
+   "steps": [
+    {
+     "katex": "1\\le|x-1|\\le 3",
+     "line": "ده أهم سؤال في الامتحان بالنسبة لـ chapter one: absolute value بين two numbers. معناها two inequalities مع بعض، والنتيجة intersection مش union.",
+     "start_sec": 0.0,
+     "duration_sec": 11.4
+    },
+    {
+     "katex": "|x-1|\\ge 1\\;\\Rightarrow\\;x\\le 0\\ \\text{or}\\ x\\ge 2",
+     "line": "inequality الأولى: absolute value of x minus one greater than or equal to one معناها x minus one greater than or equal to one أو x minus one less than or equal to minus one، يعني x greater than or equal to two أو x less than or equal to zero.",
+     "start_sec": 11.4,
+     "duration_sec": 18.36
+    },
+    {
+     "katex": "|x-1|\\le 3\\;\\Rightarrow\\;-2\\le x\\le 4",
+     "line": "التانية: absolute value of x minus one less than or equal to three معناها bounded: minus three less than or equal to x minus one less than or equal to three، يعني minus two less than or equal to x less than or equal to four.",
+     "start_sec": 29.76,
+     "duration_sec": 20.2
+    },
+    {
+     "katex": "x\\in[-2,0]\\cup[2,4]",
+     "line": "دلوقتي نعمل intersection: الجزء اللي من الأولى واللي جوه الـ range التاني. يطلع [minus two, zero] مع [two, four].",
+     "start_sec": 49.96,
+     "duration_sec": 9.08
+    },
+    {
+     "katex": "x\\in[-2,0]\\cup[2,4]",
+     "line": "يعني (c). اللي يختار [minus two, four] يبقى حل التانية بس ونسي إن الـ absolute value لازم تكون greater than or equal to one كمان.",
+     "start_sec": 59.04,
+     "duration_sec": 10.68
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "topic": "Absolute value",
+   "question": "Solve: $1\\le|x+1|\\le 3$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[-4,-2]\\cup[0,2]"
+    },
+    {
+     "key": "b",
+     "katex": "[-2,0]\\cup[2,4]"
+    },
+    {
+     "key": "c",
+     "katex": "[-4,2]"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[-4,2]$ is the inner inequality alone, the classic wrong answer.",
+   "audio": "audio/problem-50.mp3",
+   "duration_sec": 48.28,
+   "steps": [
+    {
+     "katex": "1\\le|x+1|\\le 3",
+     "line": "نفس سؤال الامتحان في الموديل B: نفس الشكل، بس العلامة جوه الـ absolute value اتغيرت. نفس الـ two steps، والفرق في الـ shift.",
+     "start_sec": 0.0,
+     "duration_sec": 9.2
+    },
+    {
+     "katex": "|x+1|\\ge 1\\;\\Rightarrow\\;x\\le -2\\ \\text{or}\\ x\\ge 0",
+     "line": "الأولى: absolute value of x plus one greater than or equal to one يعني x plus one greater than or equal to one أو x plus one less than or equal to minus one، يعني x greater than or equal to zero أو x less than or equal to minus two.",
+     "start_sec": 9.2,
+     "duration_sec": 17.48
+    },
+    {
+     "katex": "|x+1|\\le 3\\;\\Rightarrow\\;-4\\le x\\le 2",
+     "line": "التانية: absolute value of x plus one less than or equal to three يعني minus three less than or equal to x plus one less than or equal to three، يعني minus four less than or equal to x less than or equal to two.",
+     "start_sec": 26.68,
+     "duration_sec": 16.24
+    },
+    {
+     "katex": "x\\in[-4,-2]\\cup[0,2]",
+     "line": "intersection: [minus four, minus two] مع [zero, two]، (a).",
+     "start_sec": 42.92,
+     "duration_sec": 5.36
+    }
+   ]
+  }
+ ]
+}
